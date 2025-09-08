@@ -1,0 +1,13 @@
+h1
+{
+    font-size: 80px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.button-1:hover
+{
+   background-color: green; 
+}
+.button-1
+{
+    border: none;
+}

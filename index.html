@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quote Generation</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="text-center m-5 fw-bold text-black">Quote of the Day</h1>
+      <p class="text-center fs-2 text-black">
+        Press the button below to recieve a random quote!
+      </p>
+      <button
+        onclick="showQuote()"
+        class="btn btn-danger d-block m-auto p-3 rounded-5 fs-3 button-1"
+      >
+        New Quote
+      </button>
+      <p
+        id="quote"
+        class="d-flex justify-content-center align-items-center mt-3 fs-4 text-center"
+      ></p>
+      <p
+        id="author"
+        class="d-flex justify-content-center align-items-center fs-4"
+      ></p>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
